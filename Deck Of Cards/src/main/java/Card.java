@@ -1,6 +1,3 @@
-package com.cards;
-
-
 public final class Card {
     private final Suit suit;
     private final Rank rank;

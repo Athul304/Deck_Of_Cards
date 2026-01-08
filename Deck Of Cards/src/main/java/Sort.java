@@ -1,8 +1,6 @@
-package com.cards;
-
-
-import java.util.*;
-
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
 public class Sort {
     public static void main(String[] args) {
         Deck deck = new Deck();
